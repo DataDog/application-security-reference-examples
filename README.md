@@ -1,4 +1,4 @@
-# ASM Reference Examples
+# Application Security Reference Examples
 The projects in this repo are meant to be easily run to see how Datadog signals different attacks. We aim to continue adding to this repository and the list below are the attacks that can be run today. 
 
 - [Credential Stuffing](credential_stuffing/README.md)
